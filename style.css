@@ -1,0 +1,16 @@
+@font-face{font-family:"Instrument Sans";font-weight:400;font-display:swap;src:url(fonts/instrument-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500;font-display:swap;src:url(fonts/instrument-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;font-display:swap;src:url(fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}
+html{scroll-behavior:smooth}body{margin:0}
+a{color:#15173D}a:hover{color:#2450E6}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #2450E6;outline-offset:3px}
+.cell{position:relative;aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:clamp(8px,.9vw,12px);font-size:clamp(19px,2vw,26px);font-weight:600;background:#fff;color:#15173D;box-shadow:0 1px 2px rgba(21,23,61,.08),0 8px 18px -8px rgba(21,23,61,.22);transition:background-color .35s,color .35s}
+.cell.on{background:#2450E6;color:#fff}
+.cell span{position:absolute;top:5px;left:7px;font-size:11px;font-weight:600;line-height:1;opacity:.75}
+@keyframes drift{to{transform:translateX(-33.3333%)}}
+.track{display:flex;width:max-content}
+.track.go{animation:drift 48s linear infinite}
+.track.go:hover,.track.paused{animation-play-state:paused}
+.rail:not(:has(.go)){overflow-x:auto!important}
+@media (max-width:760px){.nl{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cell{transition:none}}
