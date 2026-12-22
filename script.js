@@ -1,7 +1,7 @@
-// Paste your booking link between the quotes. Every "Book a call" button uses it.
-const BOOKING_URL = "";
+// Booking link used by every "Book a call" button
+const BOOKING_URL = "https://calendly.com/srijanbhatia-puzzlesdigital/intro-call";
 
-if (BOOKING_URL) document.querySelectorAll('a[href="#book"]').forEach((a) => { a.href = BOOKING_URL; });
+if (BOOKING_URL) document.querySelectorAll('a[href*="calendly.com"]').forEach((a) => { a.href = BOOKING_URL; });
 
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 
