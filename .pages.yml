@@ -134,12 +134,16 @@ content:
       - name: name
         label: Business name
         type: string
-      - name: about
-        label: Line under the name
+      - name: number
+        label: Big number
         type: string
+        description: Leave empty to show only the text
       - name: quote
         label: Text on the card
         type: text
+      - name: about
+        label: Line under the name
+        type: string
   - name: steps
     label: How it works
     type: object

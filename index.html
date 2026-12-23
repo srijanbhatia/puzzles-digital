@@ -27,7 +27,7 @@ try {
 <div class="sky">
 <div class="wrap bar">
 <div class="logo">Puzzles Digital</div>
-<nav aria-label="Main"><a class="nl" href="#setup">What we set up</a><a class="nl" href="#results">Results</a><a class="nl" href="#price">Price</a><a class="nl" href="#questions">Questions</a><a class="btn btn-quiet" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
+<nav aria-label="Main"><a class="nl" href="#results">Results</a><a class="nl" href="#setup">What we set up</a><a class="nl" href="#price">Price</a><a class="nl" href="#questions">Questions</a><a class="btn btn-quiet" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
 </div>
 <div class="wrap hero">
 <div class="hero-text">
@@ -79,6 +79,18 @@ try {
 <div class="cost-row cost-head" aria-hidden="true"><span>{{ c.cost.now_title | escape | replace: "&#39;", "’" }}</span><span>{{ c.cost.after_title | escape | replace: "&#39;", "’" }}</span></div>
 {% for row in c.cost.rows %}<div class="cost-row"><p><span class="cost-label">{{ c.cost.now_title | escape | replace: "&#39;", "’" }} </span>{{ row.now | escape | replace: "&#39;", "’" }}</p><p class="after"><span class="cost-label">{{ c.cost.after_title | escape | replace: "&#39;", "’" }} </span>{{ row.after | escape | replace: "&#39;", "’" }}</p></div>
 {% endfor %}</div>
+</section>
+<section id="results" class="mist">
+<div class="wrap results-head">
+<div><h2>{{ c.results.headline | escape | replace: "&#39;", "’" }}</h2>
+<p class="lede">{{ c.results.text | escape | replace: "&#39;", "’" }}</p></div>
+<button type="button" class="btn btn-line" id="pause">Pause</button>
+</div>
+<div class="rail">
+<div class="track" id="track">
+{% for b in c.results.businesses %}{% assign look = forloop.index0 | modulo: 4 %}<article class="story story-{{ look }}"><div>{% if b.number %}<div class="story-number">{{ b.number | escape }}</div>{% endif %}<p>{{ b.quote | escape | replace: "&#39;", "’" }}</p></div><div><b>{{ b.name | escape | replace: "&#39;", "’" }}</b><small>{{ b.about | escape | replace: "&#39;", "’" }}</small></div></article>
+{% endfor %}</div>
+</div>
 </section>
 <section id="setup" class="wrap stack">
 <div class="setup-head">
@@ -138,18 +150,6 @@ try {
 </article>
 </div>
 </section>
-<section id="results" class="mist">
-<div class="wrap results-head">
-<div><h2>{{ c.results.headline | escape | replace: "&#39;", "’" }}</h2>
-<p class="lede">{{ c.results.text | escape | replace: "&#39;", "’" }}</p></div>
-<button type="button" class="btn btn-line" id="pause">Pause</button>
-</div>
-<div class="rail">
-<div class="track" id="track">
-{% for b in c.results.businesses %}{% assign look = forloop.index0 | modulo: 4 %}<article class="story story-{{ look }}"><p>{{ b.quote | escape | replace: "&#39;", "’" }}</p><div><b>{{ b.name | escape | replace: "&#39;", "’" }}</b><small>{{ b.about | escape | replace: "&#39;", "’" }}</small></div></article>
-{% endfor %}</div>
-</div>
-</section>
 <section class="wrap stack pad">
 <div><h2>{{ c.steps.headline | escape | replace: "&#39;", "’" }}</h2>
 <p class="lede">{{ c.steps.text | escape | replace: "&#39;", "’" }}</p></div>
@@ -202,7 +202,7 @@ try {
 <div class="wrap foot">
 <div class="foot-top">
 <p>{{ c.footer.text | escape | replace: "&#39;", "’" }}</p>
-<nav aria-label="Footer"><a href="#setup">What we set up</a><a href="#results">Results</a><a href="#price">Price</a><a href="#questions">Questions</a><a href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
+<nav aria-label="Footer"><a href="#results">Results</a><a href="#setup">What we set up</a><a href="#price">Price</a><a href="#questions">Questions</a><a href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
 </div>
 <div class="foot-tiles" aria-hidden="true"><span class="fword"><span>P</span><span>U</span><span>Z</span><span>Z</span><span>L</span><span>E</span><span>S</span></span><span class="fword"><span>D</span><span>I</span><span>G</span><span>I</span><span>T</span><span>A</span><span>L</span></span></div>
 <div class="foot-end"><span>© {{ site.time | date: "%Y" }} Puzzles Digital</span><a href="#top">Back to top</a></div>

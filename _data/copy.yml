@@ -4,7 +4,7 @@ general:
   price_usd: "$999"
   price_eur: "€999"
 hero:
-  headline: "Stop waiting for clients. Go and get them with AI."
+  headline: "Let AI bring you more clients while you're busy closing them."
   text: "I'm Srijan. In one or two sessions we build your own system for finding leads, writing emails and booking calls. You pay once and you keep it."
   price_note: "one time"
 crossword:
@@ -38,16 +38,20 @@ results:
   headline: "I run my own businesses on this"
   text: "I've also set it up with Tipple Works, my sister's agency, and KSC, a friend's plastics business. Very different things to sell, same system."
   businesses:
-    - quote: "We set up outreach to business buyers. It brought in calls and new clients."
+    - number: "~10"
+      quote: "new leads come in every month, without anyone chasing them."
       name: "KSC"
       about: "A friend's plastics business"
-    - quote: "We make coffee capsules for other brands. This is how we reach the businesses that sell coffee."
+    - number: "5+"
+      quote: "new prospective customers every month for our coffee capsules."
       name: "Matt Coffee Labs"
       about: "The company I co-founded"
-    - quote: "Finding new clients shouldn't be a job someone does by hand, so we're automating it."
+    - number: "3 to 4"
+      quote: "pitches every month for the agency."
       name: "Tipple Works"
       about: "My sister's agency"
-    - quote: "Our own coffee brand. The same system finds us bulk and business buyers."
+    - number: "10"
+      quote: "new hotels added to our distribution network in 4 months."
       name: "SPACE Coffee"
       about: "Our own brand"
 steps:
