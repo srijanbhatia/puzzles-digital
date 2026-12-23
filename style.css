@@ -195,6 +195,9 @@ html.eur .usd,html:not(.eur) .eur{display:none}
 
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:32px 72px}
 .about{padding-bottom:var(--gap-xl)}
+.about{align-items:center}
+.about img{width:100%;max-width:400px;height:auto;border-radius:28px}
+.about h2{margin-bottom:28px}
 .about p{max-width:58ch}
 .about .first{font-size:clamp(20px,2vw,24px);line-height:1.45;letter-spacing:-.01em;color:var(--ink);margin-bottom:20px}
 
@@ -238,6 +241,7 @@ details p{padding:4px 36px 16px 0;max-width:64ch}
   .pieces{grid-template-columns:minmax(0,1fr)}
   .piece:nth-child(n){grid-column:auto}
   .split{grid-template-columns:minmax(0,1fr)}
+  .about img{max-width:260px}
   .cost-list{display:grid;gap:16px}
   .cost-head{display:none}
   .cost-row{grid-template-columns:minmax(0,1fr);border-radius:16px;overflow:hidden;background:var(--mist)}
