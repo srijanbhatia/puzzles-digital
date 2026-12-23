@@ -62,4 +62,5 @@ document.querySelectorAll('a[href*="calendly.com"]').forEach((link) => {
   const url = new URL(link.href);
   tags.forEach(([name, value]) => url.searchParams.set(name, value));
   link.href = url;
+  link.addEventListener("click", () => window.gtag?.("event", "book_call_click", { button: link.dataset.button }));
 });
