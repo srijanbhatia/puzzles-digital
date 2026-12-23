@@ -45,10 +45,10 @@ pieces:
     AI takes on the SEO jobs nobody gets round to: finding what buyers search
     for, writing pages and fixing what's broken.
 results:
-  headline: I run my own businesses on this
+  headline: It's already working for these four businesses
   text: >-
-    I've also set it up with Tipple Works, my sister's agency, and KSC, a
-    friend's plastics business. Very different things to sell, same system.
+    A plastics and chemicals distributor, a coffee manufacturer, an advertising
+    agency and a coffee brand. Very different things to sell, same system.
   businesses:
     - name: KSC
       number: ~10
@@ -56,7 +56,7 @@ results:
       about: Plastics & Chemicals Distributor
     - name: Matt Coffee Labs
       number: 5+
-      quote: new prospective customers every month for our coffee capsules.
+      quote: new prospective customers every month for its coffee capsules.
       about: Coffee Manufacturer
     - name: Tipple Works
       number: 3 to 4
@@ -147,8 +147,8 @@ questions:
     - question: Can't I just do this myself?
       answer: >-
         You can. The slow part is working out what to set up, in what order, and
-        what to ask the AI for. I've already done that on my own businesses, so
-        you get to skip it.
+        what to ask the AI for. I've already worked that out, so you get to skip
+        it.
     - question: I'm not technical. Will I manage?
       answer: >-
         Yes. You tell the AI what you want in plain English. If you can write an
