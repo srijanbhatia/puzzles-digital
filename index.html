@@ -1,30 +1,39 @@
-<!doctype html>
+---
+# All the words live in _data/copy.yml
+---
+{% assign c = site.data.copy %}<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Puzzles Digital | Learn to find your own clients with AI</title>
-<meta name="description" content="One to one sessions that set up your lead finding, outreach emails, website and SEO with AI. One time fee, and you run it yourself.">
-<meta property="og:title" content="Learn to find your own clients, with AI doing the legwork">
-<meta property="og:description" content="One to one sessions that set up your lead finding, outreach emails, website and SEO with AI. One time fee, and you run it yourself.">
+<title>{{ c.google.title | escape | replace: "&#39;", "’" }}</title>
+<meta name="description" content="{{ c.google.description | escape | replace: "&#39;", "’" }}">
+<meta property="og:title" content="{{ c.hero.headline | escape | replace: "&#39;", "’" }}">
+<meta property="og:description" content="{{ c.google.description | escape | replace: "&#39;", "’" }}">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#DCE9F8">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/instrument-sans-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>
+// Visitors whose device clock is set to a European time zone see euros
+try {
+  if (/^(Europe\/|Atlantic\/(Canary|Madeira|Azores|Reykjavik|Faroe)|Africa\/Ceuta|Arctic\/Longyearbyen|Asia\/(Nicosia|Famagusta))/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)) document.documentElement.classList.add("eur");
+} catch {}
+</script>
 </head>
 <body>
 <header id="top">
 <div class="sky">
 <div class="wrap bar">
 <div class="logo">Puzzles Digital</div>
-<nav aria-label="Main"><a class="nl" href="#setup">What we set up</a><a class="nl" href="#results">Results</a><a class="nl" href="#price">Price</a><a class="nl" href="#questions">Questions</a><a class="btn btn-quiet" href="https://calendly.com/srijanbhatia-puzzlesdigital/intro-call">Book a call</a></nav>
+<nav aria-label="Main"><a class="nl" href="#setup">What we set up</a><a class="nl" href="#results">Results</a><a class="nl" href="#price">Price</a><a class="nl" href="#questions">Questions</a><a class="btn btn-quiet" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
 </div>
 <div class="wrap hero">
 <div class="hero-text">
-<h1>Learn to find your own clients, with AI doing the legwork.</h1>
-<p>I’m Srijan. We sit down one to one and set up your leads, your emails and your website. You pay once, then you run it yourself.</p>
-<div class="actions"><a class="btn" href="https://calendly.com/srijanbhatia-puzzlesdigital/intro-call">Book a call</a><span>$999, one time</span></div>
+<h1>{{ c.hero.headline | escape | replace: "&#39;", "’" }}</h1>
+<p>{{ c.hero.text | escape | replace: "&#39;", "’" }}</p>
+<div class="actions"><a class="btn" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a><span><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span>, {{ c.hero.price_note | escape | replace: "&#39;", "’" }}</span></div>
 </div>
 <div class="crossword" id="crossword">
 <div aria-hidden="true" data-w="0" style="grid-row:4;grid-column:7" class="cell on"><span>2</span>L</div>
@@ -55,8 +64,8 @@
 <div class="clue">
 <div><div class="clue-where" id="clue-where">2 down</div>
 <div class="clue-title" id="clue-title">Leads</div>
-<div class="clue-text" id="clue-text">Companies that fit, and who to write to.</div></div>
-<button type="button" id="next-clue">Next clue</button>
+<div class="clue-text" id="clue-text">{{ c.crossword.leads | escape | replace: "&#39;", "’" }}</div></div>
+<button type="button" id="next-clue">{{ c.crossword.next | escape | replace: "&#39;", "’" }}</button>
 </div>
 </div>
 </div>
@@ -64,9 +73,16 @@
 <svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 1280 160" preserveAspectRatio="xMidYMin slice" class="edge"><g class="f-sky"><rect x="0" y="0" width="81.5" height="160"></rect><rect x="80" y="0" width="81.5" height="160"></rect><rect x="160" y="0" width="81.5" height="120"></rect><rect x="240" y="0" width="81.5" height="120"></rect><rect x="320" y="0" width="81.5" height="80"></rect><rect x="400" y="0" width="81.5" height="120"></rect><rect x="480" y="0" width="81.5" height="40"></rect><rect x="560" y="0" width="81.5" height="40"></rect><rect x="640" y="0" width="81.5" height="80"></rect><rect x="720" y="0" width="81.5" height="40"></rect><rect x="880" y="0" width="81.5" height="40"></rect><rect x="960" y="0" width="81.5" height="80"></rect><rect x="1040" y="0" width="81.5" height="80"></rect><rect x="1120" y="0" width="81.5" height="120"></rect><rect x="1200" y="0" width="81.5" height="80"></rect></g><rect x="800" y="40" width="40" height="40" class="f-sun"></rect><rect x="320" y="120" width="40" height="40" class="f-sky"></rect></svg>
 </header>
 <main>
+<section class="wrap cost">
+<h2>{{ c.cost.headline | escape | replace: "&#39;", "’" }}</h2>
+<div class="cost-list">
+<div class="cost-row cost-head" aria-hidden="true"><span>{{ c.cost.now_title | escape | replace: "&#39;", "’" }}</span><span>{{ c.cost.after_title | escape | replace: "&#39;", "’" }}</span></div>
+{% for row in c.cost.rows %}<div class="cost-row"><p><span class="cost-label">{{ c.cost.now_title | escape | replace: "&#39;", "’" }} </span>{{ row.now | escape | replace: "&#39;", "’" }}</p><p class="after"><span class="cost-label">{{ c.cost.after_title | escape | replace: "&#39;", "’" }} </span>{{ row.after | escape | replace: "&#39;", "’" }}</p></div>
+{% endfor %}</div>
+</section>
 <section id="setup" class="wrap stack">
 <div class="setup-head">
-<h2>Five pieces that only work when they fit together</h2>
+<h2>{{ c.pieces.headline | escape | replace: "&#39;", "’" }}</h2>
 <svg class="figure" id="figure" viewBox="-122 -79 245 145" role="img" aria-label="Five puzzle pieces that lock together">
 <g class="p p-n"><path class="base" d="M44.2 -44.2L88.5 -22.1L69.9 -12.8L71.0 -12.1L71.9 -11.5L74.3 -11.5L76.7 -11.1L78.7 -10.4L80.1 -9.4L80.9 -8.3L80.9 -7.0L80.2 -5.9L78.7 -4.9L76.7 -4.1L74.4 -3.8L71.9 -3.8L69.6 -4.2L67.6 -4.9L66.2 -5.9L65.5 -7.1L65.5 -8.3L64.4 -8.7L62.8 -9.3L44.2 0.0L25.7 -9.3L26.8 -10.1L27.6 -10.6L30.1 -10.6L32.4 -11.0L34.4 -11.7L35.9 -12.7L36.7 -13.9L36.7 -15.1L36.0 -16.3L34.5 -17.3L32.5 -18.0L30.2 -18.4L27.7 -18.3L25.4 -18.0L23.4 -17.2L22.0 -16.2L21.2 -15.0L21.3 -13.8L20.1 -13.4L18.6 -12.8L0.0 -22.1L18.6 -31.4L20.1 -30.9L21.3 -30.4L21.2 -29.2L22.0 -28.0L23.4 -27.0L25.4 -26.3L27.7 -25.9L30.2 -25.9L32.5 -26.3L34.5 -27.0L36.0 -28.0L36.7 -29.2L36.7 -30.4L35.9 -31.6L34.4 -32.5L32.4 -33.3L30.1 -33.6L27.6 -33.6L26.8 -34.2L25.7 -35.0ZM88.5 -22.1V-35.1M69.9 -12.8V-25.8M80.9 -7.0V-20.0M65.5 -7.1V-20.0M65.5 -8.3V-21.3M25.7 -9.3V-22.2M36.7 -15.1V-28.0M21.2 -15.0V-28.0M21.3 -13.8V-26.8M0.0 -22.1V-35.1M21.3 -30.4V-43.4M21.2 -29.2V-42.2M36.7 -29.2V-42.1M25.7 -35.0V-47.9"/><path class="wall" d="M44.2 -44.2L88.5 -22.1L69.9 -12.8L71.0 -12.1L71.9 -11.5L74.3 -11.5L76.7 -11.1L78.7 -10.4L80.1 -9.4L80.9 -8.3L80.9 -7.0L80.2 -5.9L78.7 -4.9L76.7 -4.1L74.4 -3.8L71.9 -3.8L69.6 -4.2L67.6 -4.9L66.2 -5.9L65.5 -7.1L65.5 -8.3L64.4 -8.7L62.8 -9.3L44.2 0.0L25.7 -9.3L26.8 -10.1L27.6 -10.6L30.1 -10.6L32.4 -11.0L34.4 -11.7L35.9 -12.7L36.7 -13.9L36.7 -15.1L36.0 -16.3L34.5 -17.3L32.5 -18.0L30.2 -18.4L27.7 -18.3L25.4 -18.0L23.4 -17.2L22.0 -16.2L21.2 -15.0L21.3 -13.8L20.1 -13.4L18.6 -12.8L0.0 -22.1L18.6 -31.4L20.1 -30.9L21.3 -30.4L21.2 -29.2L22.0 -28.0L23.4 -27.0L25.4 -26.3L27.7 -25.9L30.2 -25.9L32.5 -26.3L34.5 -27.0L36.0 -28.0L36.7 -29.2L36.7 -30.4L35.9 -31.6L34.4 -32.5L32.4 -33.3L30.1 -33.6L27.6 -33.6L26.8 -34.2L25.7 -35.0ZM44.2 -57.2L88.5 -35.1L69.9 -25.8L71.0 -25.0L71.9 -24.4L74.3 -24.5L76.7 -24.1L78.7 -23.4L80.1 -22.4L80.9 -21.2L80.9 -20.0L80.2 -18.8L78.7 -17.8L76.7 -17.1L74.4 -16.7L71.9 -16.7L69.6 -17.1L67.6 -17.9L66.2 -18.9L65.5 -20.0L65.5 -21.3L64.4 -21.7L62.8 -22.2L44.2 -13.0L25.7 -22.2L26.8 -23.0L27.6 -23.6L30.1 -23.6L32.4 -23.9L34.4 -24.6L35.9 -25.6L36.7 -26.8L36.7 -28.0L36.0 -29.2L34.5 -30.2L32.5 -30.9L30.2 -31.3L27.7 -31.3L25.4 -30.9L23.4 -30.2L22.0 -29.2L21.2 -28.0L21.3 -26.8L20.1 -26.3L18.6 -25.8L0.0 -35.1L18.6 -44.4L20.1 -43.8L21.3 -43.4L21.2 -42.2L22.0 -41.0L23.4 -40.0L25.4 -39.2L27.7 -38.9L30.2 -38.8L32.5 -39.2L34.5 -39.9L36.0 -40.9L36.7 -42.1L36.7 -43.3L35.9 -44.5L34.4 -45.5L32.4 -46.2L30.1 -46.6L27.6 -46.6L26.8 -47.1L25.7 -47.9ZM25.7 -47.9L44.2 -57.2L44.2 -44.2L25.7 -35.0ZM44.2 -57.2L88.5 -35.1L88.5 -22.1L44.2 -44.2ZM88.5 -22.1L69.9 -12.8L69.9 -25.8L88.5 -35.1ZM69.9 -25.8L71.0 -25.0L71.0 -12.1L69.9 -12.8ZM71.0 -25.0L71.9 -24.4L71.9 -11.5L71.0 -12.1ZM71.9 -24.4L74.3 -24.5L74.3 -11.5L71.9 -11.5ZM74.3 -24.5L76.7 -24.1L76.7 -11.1L74.3 -11.5ZM76.7 -24.1L78.7 -23.4L78.7 -10.4L76.7 -11.1ZM78.7 -23.4L80.1 -22.4L80.1 -9.4L78.7 -10.4ZM80.1 -22.4L80.9 -21.2L80.9 -8.3L80.1 -9.4ZM80.9 -21.2L80.9 -20.0L80.9 -7.0L80.9 -8.3ZM80.9 -7.0L80.2 -5.9L80.2 -18.8L80.9 -20.0ZM80.2 -5.9L78.7 -4.9L78.7 -17.8L80.2 -18.8ZM78.7 -4.9L76.7 -4.1L76.7 -17.1L78.7 -17.8ZM76.7 -4.1L74.4 -3.8L74.4 -16.7L76.7 -17.1ZM74.4 -3.8L71.9 -3.8L71.9 -16.7L74.4 -16.7ZM71.9 -3.8L69.6 -4.2L69.6 -17.1L71.9 -16.7ZM69.6 -4.2L67.6 -4.9L67.6 -17.9L69.6 -17.1ZM67.6 -4.9L66.2 -5.9L66.2 -18.9L67.6 -17.9ZM66.2 -5.9L65.5 -7.1L65.5 -20.0L66.2 -18.9ZM65.5 -20.0L65.5 -21.3L65.5 -8.3L65.5 -7.1ZM65.5 -8.3L64.4 -8.7L64.4 -21.7L65.5 -21.3ZM64.4 -8.7L62.8 -9.3L62.8 -22.2L64.4 -21.7ZM62.8 -9.3L44.2 0.0L44.2 -13.0L62.8 -22.2ZM44.2 0.0L25.7 -9.3L25.7 -22.2L44.2 -13.0ZM25.7 -22.2L26.8 -23.0L26.8 -10.1L25.7 -9.3ZM26.8 -23.0L27.6 -23.6L27.6 -10.6L26.8 -10.1ZM27.6 -23.6L30.1 -23.6L30.1 -10.6L27.6 -10.6ZM30.1 -23.6L32.4 -23.9L32.4 -11.0L30.1 -10.6ZM32.4 -23.9L34.4 -24.6L34.4 -11.7L32.4 -11.0ZM34.4 -24.6L35.9 -25.6L35.9 -12.7L34.4 -11.7ZM35.9 -25.6L36.7 -26.8L36.7 -13.9L35.9 -12.7ZM36.7 -26.8L36.7 -28.0L36.7 -15.1L36.7 -13.9ZM36.7 -15.1L36.0 -16.3L36.0 -29.2L36.7 -28.0ZM36.0 -16.3L34.5 -17.3L34.5 -30.2L36.0 -29.2ZM34.5 -17.3L32.5 -18.0L32.5 -30.9L34.5 -30.2ZM32.5 -18.0L30.2 -18.4L30.2 -31.3L32.5 -30.9ZM30.2 -18.4L27.7 -18.3L27.7 -31.3L30.2 -31.3ZM27.7 -18.3L25.4 -18.0L25.4 -30.9L27.7 -31.3ZM25.4 -18.0L23.4 -17.2L23.4 -30.2L25.4 -30.9ZM23.4 -17.2L22.0 -16.2L22.0 -29.2L23.4 -30.2ZM22.0 -16.2L21.2 -15.0L21.2 -28.0L22.0 -29.2ZM21.2 -28.0L21.3 -26.8L21.3 -13.8L21.2 -15.0ZM21.3 -13.8L20.1 -13.4L20.1 -26.3L21.3 -26.8ZM20.1 -13.4L18.6 -12.8L18.6 -25.8L20.1 -26.3ZM18.6 -12.8L0.0 -22.1L0.0 -35.1L18.6 -25.8ZM0.0 -35.1L18.6 -44.4L18.6 -31.4L0.0 -22.1ZM18.6 -44.4L20.1 -43.8L20.1 -30.9L18.6 -31.4ZM20.1 -43.8L21.3 -43.4L21.3 -30.4L20.1 -30.9ZM21.3 -30.4L21.2 -29.2L21.2 -42.2L21.3 -43.4ZM21.2 -42.2L22.0 -41.0L22.0 -28.0L21.2 -29.2ZM22.0 -41.0L23.4 -40.0L23.4 -27.0L22.0 -28.0ZM23.4 -40.0L25.4 -39.2L25.4 -26.3L23.4 -27.0ZM25.4 -39.2L27.7 -38.9L27.7 -25.9L25.4 -26.3ZM27.7 -38.9L30.2 -38.8L30.2 -25.9L27.7 -25.9ZM30.2 -38.8L32.5 -39.2L32.5 -26.3L30.2 -25.9ZM32.5 -39.2L34.5 -39.9L34.5 -27.0L32.5 -26.3ZM34.5 -39.9L36.0 -40.9L36.0 -28.0L34.5 -27.0ZM36.0 -40.9L36.7 -42.1L36.7 -29.2L36.0 -28.0ZM36.7 -29.2L36.7 -30.4L36.7 -43.3L36.7 -42.1ZM36.7 -30.4L35.9 -31.6L35.9 -44.5L36.7 -43.3ZM35.9 -31.6L34.4 -32.5L34.4 -45.5L35.9 -44.5ZM34.4 -32.5L32.4 -33.3L32.4 -46.2L34.4 -45.5ZM32.4 -33.3L30.1 -33.6L30.1 -46.6L32.4 -46.2ZM30.1 -33.6L27.6 -33.6L27.6 -46.6L30.1 -46.6ZM27.6 -33.6L26.8 -34.2L26.8 -47.1L27.6 -46.6ZM26.8 -34.2L25.7 -35.0L25.7 -47.9L26.8 -47.1Z"/></g>
 <g class="p p-w"><path class="base" d="M-44.2 -44.2L-25.7 -35.0L-26.8 -34.2L-27.6 -33.6L-30.1 -33.6L-32.4 -33.3L-34.4 -32.5L-35.9 -31.6L-36.7 -30.4L-36.7 -29.2L-36.0 -28.0L-34.5 -27.0L-32.5 -26.3L-30.2 -25.9L-27.7 -25.9L-25.4 -26.3L-23.4 -27.0L-22.0 -28.0L-21.2 -29.2L-21.3 -30.4L-20.1 -30.9L-18.6 -31.4L0.0 -22.1L-18.6 -12.8L-17.5 -12.1L-16.6 -11.5L-14.2 -11.5L-11.8 -11.1L-9.8 -10.4L-8.3 -9.4L-7.5 -8.3L-7.5 -7.0L-8.3 -5.9L-9.7 -4.9L-11.7 -4.1L-14.1 -3.8L-16.5 -3.8L-18.9 -4.2L-20.9 -4.9L-22.3 -5.9L-23.0 -7.1L-23.0 -8.3L-24.1 -8.7L-25.7 -9.3L-44.2 0.0L-88.5 -22.1L-69.9 -31.4L-71.0 -32.2L-71.9 -32.8L-74.3 -32.7L-76.7 -33.1L-78.7 -33.8L-80.1 -34.8L-80.9 -36.0L-80.9 -37.2L-80.2 -38.4L-78.7 -39.4L-76.7 -40.1L-74.4 -40.5L-71.9 -40.5L-69.6 -40.1L-67.6 -39.3L-66.2 -38.3L-65.5 -37.2L-65.5 -35.9L-64.4 -35.5L-62.8 -35.0ZM-25.7 -35.0V-47.9M-36.7 -29.2V-42.1M-21.2 -29.2V-42.2M-21.3 -30.4V-43.4M0.0 -22.1V-35.1M-18.6 -12.8V-25.8M-7.5 -7.0V-20.0M-23.0 -7.1V-20.0M-23.0 -8.3V-21.3M-88.5 -22.1V-35.1M-69.9 -31.4V-44.4M-80.9 -37.2V-50.2M-65.5 -37.2V-50.1M-65.5 -35.9V-48.9"/><path class="wall" d="M-44.2 -44.2L-25.7 -35.0L-26.8 -34.2L-27.6 -33.6L-30.1 -33.6L-32.4 -33.3L-34.4 -32.5L-35.9 -31.6L-36.7 -30.4L-36.7 -29.2L-36.0 -28.0L-34.5 -27.0L-32.5 -26.3L-30.2 -25.9L-27.7 -25.9L-25.4 -26.3L-23.4 -27.0L-22.0 -28.0L-21.2 -29.2L-21.3 -30.4L-20.1 -30.9L-18.6 -31.4L0.0 -22.1L-18.6 -12.8L-17.5 -12.1L-16.6 -11.5L-14.2 -11.5L-11.8 -11.1L-9.8 -10.4L-8.3 -9.4L-7.5 -8.3L-7.5 -7.0L-8.3 -5.9L-9.7 -4.9L-11.7 -4.1L-14.1 -3.8L-16.5 -3.8L-18.9 -4.2L-20.9 -4.9L-22.3 -5.9L-23.0 -7.1L-23.0 -8.3L-24.1 -8.7L-25.7 -9.3L-44.2 0.0L-88.5 -22.1L-69.9 -31.4L-71.0 -32.2L-71.9 -32.8L-74.3 -32.7L-76.7 -33.1L-78.7 -33.8L-80.1 -34.8L-80.9 -36.0L-80.9 -37.2L-80.2 -38.4L-78.7 -39.4L-76.7 -40.1L-74.4 -40.5L-71.9 -40.5L-69.6 -40.1L-67.6 -39.3L-66.2 -38.3L-65.5 -37.2L-65.5 -35.9L-64.4 -35.5L-62.8 -35.0ZM-44.2 -57.2L-25.7 -47.9L-26.8 -47.1L-27.6 -46.6L-30.1 -46.6L-32.4 -46.2L-34.4 -45.5L-35.9 -44.5L-36.7 -43.3L-36.7 -42.1L-36.0 -40.9L-34.5 -39.9L-32.5 -39.2L-30.2 -38.8L-27.7 -38.9L-25.4 -39.2L-23.4 -40.0L-22.0 -41.0L-21.2 -42.2L-21.3 -43.4L-20.1 -43.8L-18.6 -44.4L0.0 -35.1L-18.6 -25.8L-17.5 -25.0L-16.6 -24.4L-14.2 -24.5L-11.8 -24.1L-9.8 -23.4L-8.3 -22.4L-7.5 -21.2L-7.5 -20.0L-8.3 -18.8L-9.7 -17.8L-11.7 -17.1L-14.1 -16.7L-16.5 -16.7L-18.9 -17.1L-20.9 -17.9L-22.3 -18.9L-23.0 -20.0L-23.0 -21.3L-24.1 -21.7L-25.7 -22.2L-44.2 -13.0L-88.5 -35.1L-69.9 -44.4L-71.0 -45.1L-71.9 -45.7L-74.3 -45.7L-76.7 -46.1L-78.7 -46.8L-80.1 -47.8L-80.9 -48.9L-80.9 -50.2L-80.2 -51.3L-78.7 -52.3L-76.7 -53.1L-74.4 -53.4L-71.9 -53.4L-69.6 -53.0L-67.6 -52.3L-66.2 -51.3L-65.5 -50.1L-65.5 -48.9L-64.4 -48.5L-62.8 -47.9ZM-62.8 -47.9L-44.2 -57.2L-44.2 -44.2L-62.8 -35.0ZM-44.2 -57.2L-25.7 -47.9L-25.7 -35.0L-44.2 -44.2ZM-25.7 -35.0L-26.8 -34.2L-26.8 -47.1L-25.7 -47.9ZM-26.8 -34.2L-27.6 -33.6L-27.6 -46.6L-26.8 -47.1ZM-27.6 -33.6L-30.1 -33.6L-30.1 -46.6L-27.6 -46.6ZM-30.1 -33.6L-32.4 -33.3L-32.4 -46.2L-30.1 -46.6ZM-32.4 -33.3L-34.4 -32.5L-34.4 -45.5L-32.4 -46.2ZM-34.4 -32.5L-35.9 -31.6L-35.9 -44.5L-34.4 -45.5ZM-35.9 -31.6L-36.7 -30.4L-36.7 -43.3L-35.9 -44.5ZM-36.7 -30.4L-36.7 -29.2L-36.7 -42.1L-36.7 -43.3ZM-36.7 -42.1L-36.0 -40.9L-36.0 -28.0L-36.7 -29.2ZM-36.0 -40.9L-34.5 -39.9L-34.5 -27.0L-36.0 -28.0ZM-34.5 -39.9L-32.5 -39.2L-32.5 -26.3L-34.5 -27.0ZM-32.5 -39.2L-30.2 -38.8L-30.2 -25.9L-32.5 -26.3ZM-30.2 -38.8L-27.7 -38.9L-27.7 -25.9L-30.2 -25.9ZM-27.7 -38.9L-25.4 -39.2L-25.4 -26.3L-27.7 -25.9ZM-25.4 -39.2L-23.4 -40.0L-23.4 -27.0L-25.4 -26.3ZM-23.4 -40.0L-22.0 -41.0L-22.0 -28.0L-23.4 -27.0ZM-22.0 -41.0L-21.2 -42.2L-21.2 -29.2L-22.0 -28.0ZM-21.2 -29.2L-21.3 -30.4L-21.3 -43.4L-21.2 -42.2ZM-21.3 -43.4L-20.1 -43.8L-20.1 -30.9L-21.3 -30.4ZM-20.1 -43.8L-18.6 -44.4L-18.6 -31.4L-20.1 -30.9ZM-18.6 -44.4L0.0 -35.1L0.0 -22.1L-18.6 -31.4ZM0.0 -22.1L-18.6 -12.8L-18.6 -25.8L0.0 -35.1ZM-18.6 -25.8L-17.5 -25.0L-17.5 -12.1L-18.6 -12.8ZM-17.5 -25.0L-16.6 -24.4L-16.6 -11.5L-17.5 -12.1ZM-16.6 -24.4L-14.2 -24.5L-14.2 -11.5L-16.6 -11.5ZM-14.2 -24.5L-11.8 -24.1L-11.8 -11.1L-14.2 -11.5ZM-11.8 -24.1L-9.8 -23.4L-9.8 -10.4L-11.8 -11.1ZM-9.8 -23.4L-8.3 -22.4L-8.3 -9.4L-9.8 -10.4ZM-8.3 -22.4L-7.5 -21.2L-7.5 -8.3L-8.3 -9.4ZM-7.5 -21.2L-7.5 -20.0L-7.5 -7.0L-7.5 -8.3ZM-7.5 -7.0L-8.3 -5.9L-8.3 -18.8L-7.5 -20.0ZM-8.3 -5.9L-9.7 -4.9L-9.7 -17.8L-8.3 -18.8ZM-9.7 -4.9L-11.7 -4.1L-11.7 -17.1L-9.7 -17.8ZM-11.7 -4.1L-14.1 -3.8L-14.1 -16.7L-11.7 -17.1ZM-14.1 -3.8L-16.5 -3.8L-16.5 -16.7L-14.1 -16.7ZM-16.5 -3.8L-18.9 -4.2L-18.9 -17.1L-16.5 -16.7ZM-18.9 -4.2L-20.9 -4.9L-20.9 -17.9L-18.9 -17.1ZM-20.9 -4.9L-22.3 -5.9L-22.3 -18.9L-20.9 -17.9ZM-22.3 -5.9L-23.0 -7.1L-23.0 -20.0L-22.3 -18.9ZM-23.0 -20.0L-23.0 -21.3L-23.0 -8.3L-23.0 -7.1ZM-23.0 -8.3L-24.1 -8.7L-24.1 -21.7L-23.0 -21.3ZM-24.1 -8.7L-25.7 -9.3L-25.7 -22.2L-24.1 -21.7ZM-25.7 -9.3L-44.2 0.0L-44.2 -13.0L-25.7 -22.2ZM-44.2 0.0L-88.5 -22.1L-88.5 -35.1L-44.2 -13.0ZM-88.5 -35.1L-69.9 -44.4L-69.9 -31.4L-88.5 -22.1ZM-69.9 -31.4L-71.0 -32.2L-71.0 -45.1L-69.9 -44.4ZM-71.0 -32.2L-71.9 -32.8L-71.9 -45.7L-71.0 -45.1ZM-71.9 -32.8L-74.3 -32.7L-74.3 -45.7L-71.9 -45.7ZM-74.3 -32.7L-76.7 -33.1L-76.7 -46.1L-74.3 -45.7ZM-76.7 -33.1L-78.7 -33.8L-78.7 -46.8L-76.7 -46.1ZM-78.7 -33.8L-80.1 -34.8L-80.1 -47.8L-78.7 -46.8ZM-80.1 -34.8L-80.9 -36.0L-80.9 -48.9L-80.1 -47.8ZM-80.9 -36.0L-80.9 -37.2L-80.9 -50.2L-80.9 -48.9ZM-80.9 -50.2L-80.2 -51.3L-80.2 -38.4L-80.9 -37.2ZM-80.2 -51.3L-78.7 -52.3L-78.7 -39.4L-80.2 -38.4ZM-78.7 -52.3L-76.7 -53.1L-76.7 -40.1L-78.7 -39.4ZM-76.7 -53.1L-74.4 -53.4L-74.4 -40.5L-76.7 -40.1ZM-74.4 -53.4L-71.9 -53.4L-71.9 -40.5L-74.4 -40.5ZM-71.9 -53.4L-69.6 -53.0L-69.6 -40.1L-71.9 -40.5ZM-69.6 -53.0L-67.6 -52.3L-67.6 -39.3L-69.6 -40.1ZM-67.6 -52.3L-66.2 -51.3L-66.2 -38.3L-67.6 -39.3ZM-66.2 -51.3L-65.5 -50.1L-65.5 -37.2L-66.2 -38.3ZM-65.5 -37.2L-65.5 -35.9L-65.5 -48.9L-65.5 -50.1ZM-65.5 -48.9L-64.4 -48.5L-64.4 -35.5L-65.5 -35.9ZM-64.4 -48.5L-62.8 -47.9L-62.8 -35.0L-64.4 -35.5Z"/></g>
@@ -84,7 +100,7 @@
 <div class="pieces">
 <article class="piece wide">
 <div><h3 class="word" aria-label="Leads"><span aria-hidden="true">L</span><span aria-hidden="true">E</span><span aria-hidden="true">A</span><span aria-hidden="true">D</span><span aria-hidden="true">S</span></h3>
-<p>A list of companies that fit what you sell, with the right person to write to. It keeps refilling.</p></div>
+<p>{{ c.pieces.leads | escape | replace: "&#39;", "’" }}</p></div>
 <div class="view flush">
 <div class="view-head">Example: a tire shop looking for fleet accounts</div>
 <div class="row"><div><b>Courier company, 40 vans</b><small>Fleet manager</small></div><span class="fit">Good fit</span></div>
@@ -94,7 +110,7 @@
 </article>
 <article class="piece wide">
 <div><h3 class="word" aria-label="Emails"><span aria-hidden="true">E</span><span aria-hidden="true">M</span><span aria-hidden="true">A</span><span aria-hidden="true">I</span><span aria-hidden="true">L</span><span aria-hidden="true">S</span></h3>
-<p>Short, personal emails that mention something real about each company. You approve them before they go.</p></div>
+<p>{{ c.pieces.emails | escape | replace: "&#39;", "’" }}</p></div>
 <div class="view flush">
 <div class="view-head">Example draft to a fleet manager</div>
 <div class="draft"><p>Saw you just opened a second depot. We look after tires for fleets your size and come to you, so your vans stay on the road. Worth a quick call?</p>
@@ -103,7 +119,7 @@
 </article>
 <article class="piece">
 <div><h3 class="word" aria-label="Calls"><span aria-hidden="true">C</span><span aria-hidden="true">A</span><span aria-hidden="true">L</span><span aria-hidden="true">L</span><span aria-hidden="true">S</span></h3>
-<p>Replies turn into booked calls in your calendar, without the back and forth over times.</p></div>
+<p>{{ c.pieces.calls | escape | replace: "&#39;", "’" }}</p></div>
 <div class="view">
 <b>Pick a time on Tuesday</b>
 <div class="slots"><span>9:30</span><span class="on">10:00</span><span>11:30</span><span>2:00</span><span>3:30</span><span>4:00</span></div>
@@ -111,12 +127,12 @@
 </article>
 <article class="piece">
 <div><h3 class="word" aria-label="Website"><span aria-hidden="true">W</span><span aria-hidden="true">E</span><span aria-hidden="true">B</span><span aria-hidden="true">S</span><span aria-hidden="true">I</span><span aria-hidden="true">T</span><span aria-hidden="true">E</span></h3>
-<p>A clearer site that says what you do and makes it easy to get in touch. We fix yours or build a new one.</p></div>
+<p>{{ c.pieces.website | escape | replace: "&#39;", "’" }}</p></div>
 <div class="view site"><div>Fleet tires, fitted at your depot</div><span class="chip chip-sun">Get a quote</span></div>
 </article>
 <article class="piece">
 <div><h3 class="word" aria-label="Search"><span aria-hidden="true">S</span><span aria-hidden="true">E</span><span aria-hidden="true">A</span><span aria-hidden="true">R</span><span aria-hidden="true">C</span><span aria-hidden="true">H</span></h3>
-<p>AI handles the regular SEO work: finding what buyers search for, writing pages and fixing what is broken.</p></div>
+<p>{{ c.pieces.search | escape | replace: "&#39;", "’" }}</p></div>
 <div class="view"><div class="query">fleet tire service near me</div>
 <ul class="ticks small"><li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>New page drafted</li><li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>Page titles rewritten</li><li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>Broken links fixed</li></ul></div>
 </article>
@@ -124,82 +140,75 @@
 </section>
 <section id="results" class="mist">
 <div class="wrap results-head">
-<div><h2>I use this for my own businesses</h2>
-<p class="lede">I’ve also set it up with Tipple Works, my sister’s agency, and KSC, a friend’s plastics business. Same method, very different things to sell.</p></div>
+<div><h2>{{ c.results.headline | escape | replace: "&#39;", "’" }}</h2>
+<p class="lede">{{ c.results.text | escape | replace: "&#39;", "’" }}</p></div>
 <button type="button" class="btn btn-line" id="pause">Pause</button>
 </div>
 <div class="rail">
 <div class="track" id="track">
-<article class="story story-ink"><p>We set up outreach to business buyers, and it brought in calls and new clients.</p><div><b>KSC</b><small>A friend’s plastics business</small></div></article>
-<article class="story low"><p>We make coffee capsules for other brands, so our outreach goes to businesses that sell coffee.</p><div><b>Matt Coffee Labs</b><small>The company I co-founded</small></div></article>
-<article class="story story-sun"><p>We’re automating how the agency finds new clients, so it isn’t a job someone has to do by hand.</p><div><b>Tipple Works</b><small>My sister’s agency</small></div></article>
-<article class="story story-sky low"><p>Our own coffee brand. We use the same setup to reach bulk and business buyers.</p><div><b>SPACE Coffee</b><small>Our own brand</small></div></article>
-</div>
+{% for b in c.results.businesses %}{% assign look = forloop.index0 | modulo: 4 %}<article class="story story-{{ look }}"><p>{{ b.quote | escape | replace: "&#39;", "’" }}</p><div><b>{{ b.name | escape | replace: "&#39;", "’" }}</b><small>{{ b.about | escape | replace: "&#39;", "’" }}</small></div></article>
+{% endfor %}</div>
 </div>
 </section>
 <section class="wrap stack pad">
-<div><h2>How it goes</h2>
-<p class="lede">It is only ever you and me on the call, working on your business and your accounts. Bring every question you have.</p></div>
+<div><h2>{{ c.steps.headline | escape | replace: "&#39;", "’" }}</h2>
+<p class="lede">{{ c.steps.text | escape | replace: "&#39;", "’" }}</p></div>
 <ol class="steps">
-<li><span class="num">1</span><h3>A short call</h3><p>You tell me what you sell and who buys it. If email outreach won’t work for you, I’ll say so.</p></li>
-<li><span class="num">2</span><h3>First session</h3><p>We set up your lead search and write your first emails together, on your screen.</p></li>
-<li><span class="num">3</span><h3>Second, if needed</h3><p>We go through what came back, fix what didn’t work, then do the website and SEO.</p></li>
-<li><span class="num">4</span><h3>You run it</h3><p>It is all in your accounts. There is no monthly fee to me and nothing to cancel.</p></li>
-</ol>
+{% for i in c.steps.items %}<li><span class="num">{{ forloop.index }}</span><h3>{{ i.title | escape | replace: "&#39;", "’" }}</h3><p>{{ i.text | escape | replace: "&#39;", "’" }}</p></li>
+{% endfor %}</ol>
 </section>
 <section class="wrap">
 <div class="fitband">
-<h2>A tire shop that wants fleet accounts? Yes. One that wants more drivers? No.</h2>
-<p>Email outreach works when you sell to other businesses. Agencies, suppliers, manufacturers, wholesalers and local services with company clients are all a good fit. If you only sell to the public, save your money.</p>
+<h2>{{ c.fit.headline | escape | replace: "&#39;", "’" }}</h2>
+<p>{{ c.fit.text | escape | replace: "&#39;", "’" }}</p>
 </div>
 </section>
 <section id="price" class="wrap pad">
 <div class="price">
-<div class="price-main"><h2>$999</h2><p>Once. Or the same in euros.</p><a class="btn" href="https://calendly.com/srijanbhatia-puzzlesdigital/intro-call">Book a call</a></div>
+<div class="price-main"><h2><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span></h2><p>{{ c.price.under_price | escape | replace: "&#39;", "’" }}</p><p class="worth">{{ c.price.worth_it | escape | replace: "&#39;", "’" }}</p><a class="btn" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></div>
 <div class="price-list">
-<div><h3>What you get</h3>
-<ul class="ticks"><li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>One or two private sessions</li><li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>The full setup, in your own accounts</li><li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>Answers to all your questions along the way</li></ul></div>
-<div><h3>What you need</h3>
-<p>A Claude Pro subscription, which you pay for separately. That is the AI we use to run everything. You don’t need to know how to code.</p></div>
+<div><h3>{{ c.price.get_title | escape | replace: "&#39;", "’" }}</h3>
+<ul class="ticks">{% for g in c.price.get %}<li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>{{ g | escape | replace: "&#39;", "’" }}</li>{% endfor %}</ul></div>
+<div><h3>{{ c.price.need_title | escape | replace: "&#39;", "’" }}</h3>
+<p>{{ c.price.need | escape | replace: "&#39;", "’" }}</p></div>
 </div>
 </div>
 </section>
 <section class="wrap split about">
-<h2>Who you’ll be talking to</h2>
+<h2>{{ c.about.headline | escape | replace: "&#39;", "’" }}</h2>
 <div>
-<p class="first">I’m Srijan. I co-founded Matt Coffee Labs, where I look after brand, growth and everything digital. Before that I worked at HMD Global, the company behind Nokia phones, and in advertising at Grey and M&amp;C Saatchi.</p>
-<p>I only take on one or two businesses a month, so you get my full attention while we set yours up.</p>
+<p class="first">{{ c.about.intro | escape | replace: "&#39;", "’" }}</p>
+<p>{{ c.about.more | escape | replace: "&#39;", "’" }}</p>
 </div>
 </section>
 <section id="questions" class="mist">
 <div class="wrap split pad">
-<h2>Fair questions</h2>
+<h2>{{ c.questions.headline | escape | replace: "&#39;", "’" }}</h2>
 <div class="faq">
-<details open><summary>Can you promise me a number of clients?</summary><p>No. It depends on what you sell, who you write to and how good the offer is. What I can promise is a working setup and that you’ll know how to run it.</p></details>
-<details><summary>I’m not technical. Will I manage?</summary><p>Yes. You tell the AI what you want in plain English. If you can write an email, you can do this.</p></details>
-<details><summary>Is cold email allowed where I am?</summary><p>The rules change by country, and some European countries are much stricter than the US. We look at yours before anything gets sent.</p></details>
-<details><summary>How soon can I start sending?</summary><p>A new email address needs a few weeks of warming up so you don’t land in spam. We start that first, then begin with a handful of emails a day.</p></details>
-</div>
+{% for q in c.questions.items %}<details{% if forloop.first %} open{% endif %}><summary>{{ q.question | escape | replace: "&#39;", "’" }}</summary><p>{{ q.answer | escape | replace: "&#39;", "’" }}</p></details>
+{% endfor %}</div>
 </div>
 </section>
 <section id="book">
 <div class="mist"><svg aria-hidden="true" shape-rendering="crispEdges" viewBox="0 0 1280 160" preserveAspectRatio="xMidYMax slice" class="edge"><g class="f-ink"><rect x="0" y="120" width="81.5" height="40"></rect><rect x="80" y="80" width="81.5" height="80"></rect><rect x="160" y="80" width="81.5" height="80"></rect><rect x="240" y="40" width="81.5" height="120"></rect><rect x="320" y="80" width="81.5" height="80"></rect><rect x="400" y="120" width="81.5" height="40"></rect><rect x="480" y="120" width="81.5" height="40"></rect><rect x="640" y="120" width="81.5" height="40"></rect><rect x="720" y="120" width="81.5" height="40"></rect><rect x="800" y="80" width="81.5" height="80"></rect><rect x="880" y="120" width="81.5" height="40"></rect><rect x="960" y="80" width="81.5" height="80"></rect><rect x="1040" y="40" width="81.5" height="120"></rect><rect x="1120" y="40" width="81.5" height="120"></rect><rect x="1200" y="0" width="81.5" height="160"></rect></g><rect x="560" y="80" width="40" height="40" class="f-blue"></rect></svg></div>
 <div class="ink"><div class="wrap close">
-<h2>Tell me what you sell. I’ll tell you if this will work.</h2>
-<a class="btn btn-sun" href="https://calendly.com/srijanbhatia-puzzlesdigital/intro-call" id="book-link">Book a call</a>
+<h2>{{ c.closing.headline | escape | replace: "&#39;", "’" }}</h2>
+<p>{{ c.closing.text | escape | replace: "&#39;", "’" }}</p>
+<a class="btn btn-sun" href="{{ c.general.booking_link | escape }}" id="book-link">{{ c.general.button | escape | replace: "&#39;", "’" }}</a>
 </div></div>
 </section>
 </main>
 <footer class="ink">
 <div class="wrap foot">
 <div class="foot-top">
-<p>One to one sessions that set up your leads, emails, calls, website and search with AI. Then you run it yourself.</p>
-<nav aria-label="Footer"><a href="#setup">What we set up</a><a href="#results">Results</a><a href="#price">Price</a><a href="#questions">Questions</a><a href="https://calendly.com/srijanbhatia-puzzlesdigital/intro-call">Book a call</a></nav>
+<p>{{ c.footer.text | escape | replace: "&#39;", "’" }}</p>
+<nav aria-label="Footer"><a href="#setup">What we set up</a><a href="#results">Results</a><a href="#price">Price</a><a href="#questions">Questions</a><a href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
 </div>
 <div class="foot-tiles" aria-hidden="true"><span class="fword"><span>P</span><span>U</span><span>Z</span><span>Z</span><span>L</span><span>E</span><span>S</span></span><span class="fword"><span>D</span><span>I</span><span>G</span><span>I</span><span>T</span><span>A</span><span>L</span></span></div>
-<div class="foot-end"><span>© 2026 Puzzles Digital</span><a href="#top">Back to top</a></div>
+<div class="foot-end"><span>© {{ site.time | date: "%Y" }} Puzzles Digital</span><a href="#top">Back to top</a></div>
 </div>
 </footer>
+<script type="application/json" id="clues">{{ c.crossword | jsonify | replace: "<", "\u003c" }}</script>
 <script src="script.js"></script>
 </body>
 </html>

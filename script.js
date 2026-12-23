@@ -1,18 +1,14 @@
-// Booking link used by every "Book a call" button
-const BOOKING_URL = "https://calendly.com/srijanbhatia-puzzlesdigital/intro-call";
-
-if (BOOKING_URL) document.querySelectorAll('a[href*="calendly.com"]').forEach((a) => { a.href = BOOKING_URL; });
-
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 
 // Crossword: light up one word at a time
+const text = JSON.parse(document.getElementById("clues").textContent);
 const clues = [
-  ["2 down", "Leads", "Companies that fit, and who to write to."],
-  ["4 down", "Emails", "Short, personal and approved by you."],
-  ["1 down", "Calls", "Replies that turn into a booked slot."],
-  ["3 across", "Website", "Says what you do. Easy to get in touch."],
-  ["5 across", "Search", "SEO work that AI keeps on top of."],
-];
+  ["2 down", "Leads", text.leads],
+  ["4 down", "Emails", text.emails],
+  ["1 down", "Calls", text.calls],
+  ["3 across", "Website", text.website],
+  ["5 across", "Search", text.search],
+].map((clue) => clue.map((part) => part.replaceAll("'", "\u2019")));
 const crossword = document.getElementById("crossword");
 let current = 0;
 function showClue(n) {
