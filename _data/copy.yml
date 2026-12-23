@@ -95,14 +95,34 @@ fit:
     company clients: your buyers have an inbox, and you can reach them this way.
     If you only sell to the public, save your money.
 price:
+  headline: A private AI masterclass in getting clients, built on your business
+  text: >-
+    You don't watch someone else do it. We build it together, and you leave
+    knowing how to run it, change it and make it better.
   under_price: Once. No monthly fee to me.
   worth_it: Now think about what one new client is worth to you.
-  get_title: What you get
+  get_title: What you walk away with
   get:
-    - One or two private sessions with me
-    - The full setup, working in your own accounts
-    - Your first emails, written with you
-    - Answers to every question along the way
+    - title: A one-to-one masterclass
+      text: One or two live sessions with me, and every question answered.
+    - title: A system that finds leads
+      text: Companies that fit what you sell, and who to write to.
+    - title: Outreach that sounds like you
+      text: Your first emails written with you, and a way to keep making more.
+    - title: A website that gets the call
+      text: We fix the one you have, or build a new one.
+    - title: SEO that keeps moving
+      text: AI finds what buyers search for and writes the pages.
+    - title: The skill to keep improving it
+      text: Try a new offer or a new market yourself, whenever you like.
+  agency_title: Pay an agency to do it
+  agency_cost: Tens of thousands a year
+  agency_text: >-
+    Outreach agencies commonly charge $2,000 or more a month, for as long as you
+    stay.
+  yours_title: Learn to run it yourself
+  yours_note: once
+  yours_text: It runs in your own accounts, and the know-how is yours to keep.
   need_title: What you need
   need: >-
     A Claude Pro subscription, which you pay for separately. That's the AI we

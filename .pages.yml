@@ -184,6 +184,12 @@ content:
     label: Price section
     type: object
     fields:
+    - name: headline
+      label: Headline
+      type: text
+    - name: text
+      label: Text under the headline
+      type: text
     - name: under_price
       label: Line under the price
       type: string
@@ -191,17 +197,47 @@ content:
       label: Second line under the price
       type: text
     - name: get_title
-      label: 'What you get: title'
+      label: 'What they get: title'
       type: string
     - name: get
-      label: What you get
+      label: What they get
+      type: object
+      list:
+        min: 1
+        max: 12
+        collapsible:
+          collapsed: true
+          summary: '{index}. {title}'
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+    - name: agency_title
+      label: 'Comparison, left: title'
       type: string
-      list: true
+    - name: agency_cost
+      label: 'Comparison, left: cost'
+      type: string
+    - name: agency_text
+      label: 'Comparison, left: text'
+      type: text
+    - name: yours_title
+      label: 'Comparison, right: title'
+      type: string
+    - name: yours_note
+      label: 'Comparison, right: word after the price'
+      type: string
+    - name: yours_text
+      label: 'Comparison, right: text'
+      type: text
     - name: need_title
-      label: 'What you need: title'
+      label: 'What they need: title'
       type: string
     - name: need
-      label: What you need
+      label: What they need
       type: text
   - name: about
     label: About you

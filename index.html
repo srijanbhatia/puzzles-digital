@@ -163,15 +163,22 @@ try {
 <p>{{ c.fit.text | escape | replace: "&#39;", "’" }}</p>
 </div>
 </section>
-<section id="price" class="wrap pad">
+<section id="price" class="wrap stack pad">
+<div class="price-head"><h2>{{ c.price.headline | escape | replace: "&#39;", "’" }}</h2>
+<p class="lede">{{ c.price.text | escape | replace: "&#39;", "’" }}</p></div>
 <div class="price">
-<div class="price-main"><h2><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span></h2><p>{{ c.price.under_price | escape | replace: "&#39;", "’" }}</p><p class="worth">{{ c.price.worth_it | escape | replace: "&#39;", "’" }}</p><a class="btn" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></div>
+<div class="price-main"><p class="price-figure"><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span></p><p>{{ c.price.under_price | escape | replace: "&#39;", "’" }}</p><p class="worth">{{ c.price.worth_it | escape | replace: "&#39;", "’" }}</p><a class="btn" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></div>
 <div class="price-list">
-<div><h3>{{ c.price.get_title | escape | replace: "&#39;", "’" }}</h3>
-<ul class="ticks">{% for g in c.price.get %}<li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>{{ g | escape | replace: "&#39;", "’" }}</li>{% endfor %}</ul></div>
-<div><h3>{{ c.price.need_title | escape | replace: "&#39;", "’" }}</h3>
-<p>{{ c.price.need | escape | replace: "&#39;", "’" }}</p></div>
+<h3>{{ c.price.get_title | escape | replace: "&#39;", "’" }}</h3>
+<ul class="gets">
+{% for g in c.price.get %}<li><svg class="tick" aria-hidden="true" viewBox="0 0 20 20"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><div><b>{{ g.title | escape | replace: "&#39;", "’" }}</b><p>{{ g.text | escape | replace: "&#39;", "’" }}</p></div></li>
+{% endfor %}</ul>
 </div>
+<div class="versus">
+<div><h3>{{ c.price.agency_title | escape | replace: "&#39;", "’" }}</h3><p class="versus-cost">{{ c.price.agency_cost | escape | replace: "&#39;", "’" }}</p><p>{{ c.price.agency_text | escape | replace: "&#39;", "’" }}</p></div>
+<div class="versus-yours"><h3>{{ c.price.yours_title | escape | replace: "&#39;", "’" }}</h3><p class="versus-cost"><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span>, {{ c.price.yours_note | escape | replace: "&#39;", "’" }}</p><p>{{ c.price.yours_text | escape | replace: "&#39;", "’" }}</p></div>
+</div>
+<p class="need"><b>{{ c.price.need_title | escape | replace: "&#39;", "’" }}:</b> {{ c.price.need | escape | replace: "&#39;", "’" }}</p>
 </div>
 </section>
 <section class="wrap split about">
