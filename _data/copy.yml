@@ -1,107 +1,158 @@
 general:
-  button: "Book a free call"
-  booking_link: "https://calendly.com/srijanbhatia-puzzlesdigital/intro-call"
-  price_usd: "$999"
-  price_eur: "€999"
+  button: Book a free call
+  booking_link: https://calendly.com/srijanbhatia-puzzlesdigital/intro-call
+  price_usd: $999
+  price_eur: €999
 hero:
-  headline: "Let AI bring you more clients while you're busy closing them."
-  text: "I'm Srijan. In one or two sessions we build your own system for finding leads, writing emails and booking calls. You pay once and you keep it."
-  price_note: "one time"
+  headline: Let AI bring you more clients while you're busy closing them.
+  text: >-
+    I'm Srijan. In one or two sessions we build your own system for finding
+    leads, writing emails and booking calls. You pay once and you keep it.
+  price_note: one time
 crossword:
-  next: "Next clue"
-  leads: "Companies that fit, and who to write to."
-  emails: "Personal, ready to go, approved by you."
-  calls: "Replies that turn into a booked slot."
-  website: "Says what you do. Asks for the call."
-  search: "The SEO jobs nobody gets round to."
+  next: Next clue
+  leads: Companies that fit, and who to write to.
+  emails: Personal, ready to go, approved by you.
+  calls: Replies that turn into a booked slot.
+  website: Says what you do. Asks for the call.
+  search: The SEO jobs nobody gets round to.
 cost:
-  headline: "The work you keep putting off is the work that brings clients in"
-  now_title: "Right now"
-  after_title: "After we set it up"
+  headline: The work you keep putting off is the work that brings clients in
+  now_title: Right now
+  after_title: After we set it up
   rows:
-    - now: "You count on referrals and hope next month is busy."
-      after: "You open your laptop to a list of companies that fit."
-    - now: "You plan to do outreach on Friday. Then Friday fills up."
-      after: "The emails are already drafted. You read them and press approve."
-    - now: "Your website sits there and you're not sure it does anything."
-      after: "Your website says what you do and asks for the call."
-    - now: "You think about an agency, then see another monthly bill."
-      after: "You paid once. It runs in your own accounts."
+    - now: You count on referrals and hope next month is busy.
+      after: You open your laptop to a list of companies that fit.
+    - now: You plan to do outreach on Friday. Then Friday fills up.
+      after: The emails are already drafted. You read them and press approve.
+    - now: Your website sits there and you're not sure it does anything.
+      after: Your website says what you do and asks for the call.
+    - now: You think about an agency, then see another monthly bill.
+      after: You paid once. It runs in your own accounts.
 pieces:
-  headline: "Five pieces that turn a stranger into a booked call"
-  leads: "Companies that match what you sell, with the right person to write to. The list keeps refilling, so you never start from a blank page."
-  emails: "Every email mentions something real about the company, so it reads like you wrote it. Nothing goes out until you approve it."
-  calls: "They reply, they pick a time, it lands in your calendar. No back and forth."
-  website: "The first thing people do is look you up. We fix your site, or build a new one, so it's ready when they do."
-  search: "AI takes on the SEO jobs nobody gets round to: finding what buyers search for, writing pages and fixing what's broken."
+  headline: Five pieces that turn a stranger into a booked call
+  leads: >-
+    Companies that match what you sell, with the right person to write to. The
+    list keeps refilling, so you never start from a blank page.
+  emails: >-
+    Every email mentions something real about the company, so it reads like you
+    wrote it. Nothing goes out until you approve it.
+  calls: They reply, they pick a time, it lands in your calendar. No back and forth.
+  website: >-
+    The first thing people do is look you up. We fix your site, or build a new
+    one, so it's ready when they do.
+  search: >-
+    AI takes on the SEO jobs nobody gets round to: finding what buyers search
+    for, writing pages and fixing what's broken.
 results:
-  headline: "I run my own businesses on this"
-  text: "I've also set it up with Tipple Works, my sister's agency, and KSC, a friend's plastics business. Very different things to sell, same system."
+  headline: I run my own businesses on this
+  text: >-
+    I've also set it up with Tipple Works, my sister's agency, and KSC, a
+    friend's plastics business. Very different things to sell, same system.
   businesses:
-    - number: "~10"
-      quote: "new leads come in every month, without anyone chasing them."
-      name: "KSC"
-      about: "A friend's plastics business"
-    - number: "5+"
-      quote: "new prospective customers every month for our coffee capsules."
-      name: "Matt Coffee Labs"
-      about: "The company I co-founded"
-    - number: "3 to 4"
-      quote: "pitches every month for the agency."
-      name: "Tipple Works"
-      about: "My sister's agency"
-    - number: "10"
-      quote: "new hotels added to our distribution network in 4 months."
-      name: "SPACE Coffee"
-      about: "Our own brand"
+    - name: KSC
+      number: ~10
+      quote: new leads come in every month, without anyone chasing them.
+      about: Plastics & Chemicals Distributor
+    - name: Matt Coffee Labs
+      number: 5+
+      quote: new prospective customers every month for our coffee capsules.
+      about: The company I co-founded
+    - name: Tipple Works
+      number: 3 to 4
+      quote: pitches every month for the agency.
+      about: My sister's agency
+    - name: SPACE Coffee
+      number: "10"
+      quote: new hotels added to our distribution network in 4 months.
+      about: Our own brand
 steps:
-  headline: "One or two sessions, and it's yours"
-  text: "It's only you and me on the call, working on your business, in your accounts. There's no course to sit through."
+  headline: One or two sessions, and it's yours
+  text: >-
+    It's only you and me on the call, working on your business, in your
+    accounts. There's no course to sit through.
   items:
-    - title: "A free 20-minute call"
-      text: "Tell me what you sell and who buys it. If this won't work for you, I'll say so."
-    - title: "First session"
-      text: "We build your lead search and write your first emails together, on your screen."
-    - title: "Second, if needed"
-      text: "We look at what came back, fix what didn't work, then do the website and SEO."
-    - title: "You run it"
-      text: "It's all in your accounts. There's no monthly fee to me and nothing to cancel."
+    - title: A free 20-minute call
+      text: >-
+        Tell me what you sell and who buys it. If this won't work for you, I'll
+        say so.
+    - title: First session
+      text: >-
+        We build your lead search and write your first emails together, on your
+        screen.
+    - title: Second, if needed
+      text: >-
+        We look at what came back, fix what didn't work, then do the website and
+        SEO.
+    - title: You run it
+      text: >-
+        It's all in your accounts. There's no monthly fee to me and nothing to
+        cancel.
 fit:
-  headline: "Do you sell to other businesses? Then this is for you."
-  text: "Agencies, suppliers, manufacturers, wholesalers and local services with company clients: your buyers have an inbox, and you can reach them this way. If you only sell to the public, save your money."
+  headline: Do you sell to other businesses? Then this is for you.
+  text: >-
+    Agencies, suppliers, manufacturers, wholesalers and local services with
+    company clients: your buyers have an inbox, and you can reach them this way.
+    If you only sell to the public, save your money.
 price:
-  under_price: "Once. No monthly fee to me."
-  worth_it: "Now think about what one new client is worth to you."
-  get_title: "What you get"
+  under_price: Once. No monthly fee to me.
+  worth_it: Now think about what one new client is worth to you.
+  get_title: What you get
   get:
-    - "One or two private sessions with me"
-    - "The full setup, working in your own accounts"
-    - "Your first emails, written with you"
-    - "Answers to every question along the way"
-  need_title: "What you need"
-  need: "A Claude Pro subscription, which you pay for separately. That's the AI we use to run everything. You don't need to know how to code."
+    - One or two private sessions with me
+    - The full setup, working in your own accounts
+    - Your first emails, written with you
+    - Answers to every question along the way
+  need_title: What you need
+  need: >-
+    A Claude Pro subscription, which you pay for separately. That's the AI we
+    use to run everything. You don't need to know how to code.
 about:
-  headline: "You get me, not a sales team"
-  intro: "I'm Srijan. I co-founded Matt Coffee Labs, where I look after brand, growth and everything digital. Before that I worked at HMD Global, the company behind Nokia phones, and in advertising at Grey and M&C Saatchi."
-  more: "I only take on one or two businesses a month, so you get my full attention while we set yours up."
+  headline: You get me, not a sales team
+  intro: >-
+    I'm Srijan. I co-founded Matt Coffee Labs, where I look after brand, growth
+    and everything digital. Before that I worked at HMD Global, the company
+    behind Nokia phones, and in advertising at Grey and M&C Saatchi.
+  more: >-
+    I only take on one or two businesses a month, so you get my full attention
+    while we set yours up.
 questions:
-  headline: "Fair questions"
+  headline: Fair questions
   items:
-    - question: "Can you promise me a number of clients?"
-      answer: "No, and be careful with anyone who does. It depends on what you sell, who you write to and how good the offer is. What I can promise is a working setup and that you'll know how to run it."
-    - question: "Can't I just do this myself?"
-      answer: "You can. The slow part is working out what to set up, in what order, and what to ask the AI for. I've already done that on my own businesses, so you get to skip it."
-    - question: "I'm not technical. Will I manage?"
-      answer: "Yes. You tell the AI what you want in plain English. If you can write an email, you can do this."
-    - question: "Is cold email allowed where I am?"
-      answer: "The rules change by country, and some European countries are much stricter than the US. We look at yours before anything gets sent."
-    - question: "How soon can I start sending?"
-      answer: "A new email address needs a few weeks of warming up so you don't land in spam. That's a good reason to start now. We set it warming first, then begin with a handful of emails a day."
+    - question: Can you promise me a number of clients?
+      answer: >-
+        No, and be careful with anyone who does. It depends on what you sell,
+        who you write to and how good the offer is. What I can promise is a
+        working setup and that you'll know how to run it.
+    - question: Can't I just do this myself?
+      answer: >-
+        You can. The slow part is working out what to set up, in what order, and
+        what to ask the AI for. I've already done that on my own businesses, so
+        you get to skip it.
+    - question: I'm not technical. Will I manage?
+      answer: >-
+        Yes. You tell the AI what you want in plain English. If you can write an
+        email, you can do this.
+    - question: Is cold email allowed where I am?
+      answer: >-
+        The rules change by country, and some European countries are much
+        stricter than the US. We look at yours before anything gets sent.
+    - question: How soon can I start sending?
+      answer: >-
+        A new email address needs a few weeks of warming up so you don't land in
+        spam. That's a good reason to start now. We set it warming first, then
+        begin with a handful of emails a day.
 closing:
-  headline: "Your next client won't come from waiting."
-  text: "Give me 20 minutes. Tell me what you sell, and I'll tell you honestly if this will work."
+  headline: Your next client won't come from waiting.
+  text: >-
+    Give me 20 minutes. Tell me what you sell, and I'll tell you honestly if
+    this will work.
 footer:
-  text: "One to one sessions that set up your leads, emails, calls, website and search with AI. Then you run it yourself."
+  text: >-
+    One to one sessions that set up your leads, emails, calls, website and
+    search with AI. Then you run it yourself.
 google:
-  title: "Puzzles Digital | Your own AI system for finding clients"
-  description: "In one or two private sessions we set up AI to find your leads, draft your emails and book your calls. You pay once, then you run it yourself."
+  title: Puzzles Digital | Your own AI system for finding clients
+  description: >-
+    In one or two private sessions we set up AI to find your leads, draft your
+    emails and book your calls. You pay once, then you run it yourself.
