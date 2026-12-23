@@ -55,3 +55,11 @@ if (calm.matches) {
   track.classList.add("go");
   pause.addEventListener("click", () => { pause.textContent = track.classList.toggle("paused") ? "Play" : "Pause"; });
 }
+
+// Pass the campaign tags in an email link on to Calendly, so a booking shows which email it came from
+const tags = [...new URLSearchParams(location.search)].filter(([name]) => name.startsWith("utm_"));
+document.querySelectorAll('a[href*="calendly.com"]').forEach((link) => {
+  const url = new URL(link.href);
+  tags.forEach(([name, value]) => url.searchParams.set(name, value));
+  link.href = url;
+});

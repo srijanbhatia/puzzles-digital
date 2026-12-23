@@ -27,13 +27,13 @@ try {
 <div class="sky">
 <div class="wrap bar">
 <div class="logo">Puzzles Digital</div>
-<nav aria-label="Main"><a class="nl" href="#results">Results</a><a class="nl" href="#setup">What we set up</a><a class="nl" href="#price">Price</a><a class="nl" href="#questions">Questions</a><a class="btn btn-quiet" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
+<nav aria-label="Main"><a class="nl" href="#results">Results</a><a class="nl" href="#setup">What we set up</a><a class="nl" href="#price">Price</a><a class="nl" href="#questions">Questions</a><a class="btn btn-quiet" href="{{ c.general.booking_link | escape }}" data-umami-event="Book a free call" data-umami-event-button="header">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
 </div>
 <div class="wrap hero">
 <div class="hero-text">
 <h1>{{ c.hero.headline | escape | replace: "&#39;", "’" }}</h1>
 <p>{{ c.hero.text | escape | replace: "&#39;", "’" }}</p>
-<div class="actions"><a class="btn" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a><span><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span>, {{ c.hero.price_note | escape | replace: "&#39;", "’" }}</span></div>
+<div class="actions"><a class="btn" href="{{ c.general.booking_link | escape }}" data-umami-event="Book a free call" data-umami-event-button="top">{{ c.general.button | escape | replace: "&#39;", "’" }}</a><span><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span>, {{ c.hero.price_note | escape | replace: "&#39;", "’" }}</span></div>
 </div>
 <div class="crossword" id="crossword">
 <div aria-hidden="true" data-w="0" style="grid-row:4;grid-column:7" class="cell on"><span>2</span>L</div>
@@ -167,7 +167,7 @@ try {
 <div class="price-head"><h2>{{ c.price.headline | escape | replace: "&#39;", "’" }}</h2>
 <p class="lede">{{ c.price.text | escape | replace: "&#39;", "’" }}</p></div>
 <div class="price">
-<div class="price-main"><p class="price-figure"><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span></p><p>{{ c.price.under_price | escape | replace: "&#39;", "’" }}</p><p class="worth">{{ c.price.worth_it | escape | replace: "&#39;", "’" }}</p><a class="btn" href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></div>
+<div class="price-main"><p class="price-figure"><span class="usd">{{ c.general.price_usd | escape | replace: "&#39;", "’" }}</span><span class="eur">{{ c.general.price_eur | escape | replace: "&#39;", "’" }}</span></p><p>{{ c.price.under_price | escape | replace: "&#39;", "’" }}</p><p class="worth">{{ c.price.worth_it | escape | replace: "&#39;", "’" }}</p><a class="btn" href="{{ c.general.booking_link | escape }}" data-umami-event="Book a free call" data-umami-event-button="price">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></div>
 <div class="price-list">
 <h3>{{ c.price.get_title | escape | replace: "&#39;", "’" }}</h3>
 <ul class="gets">
@@ -182,9 +182,11 @@ try {
 </div>
 </section>
 <section class="wrap split about">
-<img src="images/srijan.jpg" width="880" height="1100" alt="Srijan Bhatia" loading="lazy">
-<div>
+<div class="about-head">
+<img src="images/srijan.jpg?v={{ site.time | date: "%s" }}" width="384" height="384" alt="Srijan Bhatia" loading="lazy">
 <h2>{{ c.about.headline | escape | replace: "&#39;", "’" }}</h2>
+</div>
+<div>
 <p class="first">{{ c.about.intro | escape | replace: "&#39;", "’" }}</p>
 <p>{{ c.about.more | escape | replace: "&#39;", "’" }}</p>
 </div>
@@ -202,7 +204,7 @@ try {
 <div class="ink"><div class="wrap close">
 <h2>{{ c.closing.headline | escape | replace: "&#39;", "’" }}</h2>
 <p>{{ c.closing.text | escape | replace: "&#39;", "’" }}</p>
-<a class="btn btn-sun" href="{{ c.general.booking_link | escape }}" id="book-link">{{ c.general.button | escape | replace: "&#39;", "’" }}</a>
+<a class="btn btn-sun" href="{{ c.general.booking_link | escape }}" data-umami-event="Book a free call" data-umami-event-button="closing" id="book-link">{{ c.general.button | escape | replace: "&#39;", "’" }}</a>
 </div></div>
 </section>
 </main>
@@ -210,13 +212,14 @@ try {
 <div class="wrap foot">
 <div class="foot-top">
 <p>{{ c.footer.text | escape | replace: "&#39;", "’" }}</p>
-<nav aria-label="Footer"><a href="#results">Results</a><a href="#setup">What we set up</a><a href="#price">Price</a><a href="#questions">Questions</a><a href="{{ c.general.booking_link | escape }}">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
+<nav aria-label="Footer"><a href="#results">Results</a><a href="#setup">What we set up</a><a href="#price">Price</a><a href="#questions">Questions</a><a href="{{ c.general.booking_link | escape }}" data-umami-event="Book a free call" data-umami-event-button="footer">{{ c.general.button | escape | replace: "&#39;", "’" }}</a></nav>
 </div>
 <div class="foot-tiles" aria-hidden="true"><span class="fword"><span>P</span><span>U</span><span>Z</span><span>Z</span><span>L</span><span>E</span><span>S</span></span><span class="fword"><span>D</span><span>I</span><span>G</span><span>I</span><span>T</span><span>A</span><span>L</span></span></div>
 <div class="foot-end"><span>© {{ site.time | date: "%Y" }} Puzzles Digital</span><a href="#top">Back to top</a></div>
 </div>
 </footer>
 <script type="application/json" id="clues">{{ c.crossword | jsonify | replace: "<", "\u003c" }}</script>
-<script src="script.js?v={{ site.time | date: "%s" }}"></script>
+{% if site.umami_id %}<script defer src="https://cloud.umami.is/script.js" data-website-id="{{ site.umami_id }}" data-domains="puzzlesdigital.com"></script>
+{% endif %}<script src="script.js?v={{ site.time | date: "%s" }}"></script>
 </body>
 </html>

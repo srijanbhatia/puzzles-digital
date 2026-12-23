@@ -1,3 +1,5 @@
 # GitHub Pages builds the site with Jekyll: index.html is the layout, _data/copy.yml holds the words
 title: Puzzles Digital
 exclude: [README.md]
+# Visitor counting without cookies (umami.is). Paste the website ID here to switch it on
+umami_id:
